@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react'
 import './App.css'
-import { useAppDispatch, useAppSelector } from './hooks/hooks'
+import { useAppDispatch } from './hooks/hooks'
 import { getUserInfoThunk } from './state/slices/userInfoSlice'
 import Header from './components/Header/Header'
 import { getStatusInfoThunk } from './state/slices/statusSlice'
