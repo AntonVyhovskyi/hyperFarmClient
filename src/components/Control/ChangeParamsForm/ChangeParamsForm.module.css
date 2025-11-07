@@ -1,0 +1,50 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 6px;
+}
+
+.form input,
+.form select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.155);
+    background-color: rgba(255, 255, 255, 0.01);
+    color: white;
+    font-size: 14px;
+}
+
+.form select option {
+    background-color: #151d2c;
+    color: white;
+}
+
+.form input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.155);
+    outline: none;
+}
+
+.form button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background-color: #1e40af;
+}

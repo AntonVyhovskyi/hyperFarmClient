@@ -1,0 +1,66 @@
+.header {
+    width: 100%;
+    border-bottom: 2px solid #2c3e50;
+    background-color: rgba(255, 255, 255, 0.025);
+}
+
+.container {
+    max-width: 1230px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 120px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.logo img {
+    width: 100%;
+
+}
+
+.trading {
+    color: rgba(17, 248, 17, 0.67);
+    font-weight: 700;
+    background-color: rgba(255, 255, 255, 0.438);
+    padding: 7px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.stopped {
+    color: rgba(255, 255, 255, 0.67);
+    font-weight: 700;
+    background-color: rgba(255, 255, 255, 0.438);
+    padding: 7px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.pass {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pass input {
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: rgba(240, 248, 255, 0.589);
+}
+
+
+.checkButton {
+    background-color: rgba(106, 106, 106, 0.161);
+    padding: 5px;
+    border-radius: 10px;
+}

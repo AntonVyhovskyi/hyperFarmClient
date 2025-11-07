@@ -1,0 +1,44 @@
+.cards {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.container {
+    max-width: 1230px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+
+}
+
+.card {
+    flex-grow: 1;
+    border-radius: 10px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.balance {
+    background-color: #eaf0fe;
+
+}
+
+.balance div {
+    color: #60a5fa;
+    font-weight: 700;
+}
+
+.position {
+    background-color: #f5ecfd;
+
+}
+.position div {
+    color: #c084fc;
+    font-weight: 700;
+}
